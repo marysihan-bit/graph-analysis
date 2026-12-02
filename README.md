@@ -12,7 +12,7 @@ https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laun
 
 Файл: HI-Small_Trans.csv.
 
-Период исследования: 3–4 сентября 2022 года.
+Период исследования: 3-4 сентября 2022 года.
 
 ## Инструкция по запуску
 
